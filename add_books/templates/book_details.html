@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>BOOK DETAILS</title>
+    <style></style>
+    <style>
+      form{
+            width:50%;
+            margin:20px auto;
+            padding:20px;
+            border:1px solid ;
+            border-radius: 10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+            display:flex;
+            flex-direction: column;align-items: center;
+        }
+        label{
+            margin-bottom: 10px;
+        }
+        input[type="text"],select{
+            width:100%;
+            height: 20px;
+            margin-bottom: 20px;
+            padding: 10px;
+            border:1px solid;
+        }
+        input[type="email"] {
+            width:100%;
+            height:20px;
+        }
+        input[type="gender"],select{
+            width:100%;
+            height: 20px;
+            margin-bottom: 20px;
+            padding: 10px;
+            border:1px solid;
+        }
+        body{
+            background-color: lightskyblue;
+        }
+    </style>
+     <link rel="stylesheet" href="../../static/assets/styles/bootstrap/css/bootstrap.css">
+ <link rel="stylesheet" href="../../static/assets/styles/main.css">
+
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Features</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Pricing</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown link
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<form action="">
+    <h2>REGISTRATION FORM</h2>
+    <label for="author">Author:</label>
+    <input type="text" id="author" name="author">
+    <label for="price">price:</label>
+    <input type="number" id="price" name="price">
+    <label for="description">description:</label>
+    <textarea name="description" id="description"></textarea>
+</form>
+
+</body>
+</html>
